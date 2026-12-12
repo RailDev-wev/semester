@@ -89,4 +89,4 @@ frontend/
 - Minimum wage and permit rules: values in `backend/semester/engine/rules.py` must be checked against minimumwage.go.kr and hikorea.go.kr; game numbers are simplified for balance.
 - Libraries: FastAPI, Uvicorn, httpx, python-dotenv, pytest, React, Vite, react-router-dom, qrcode.react.
 - LLM: Groq API.
-- An AI assistant (Claude, Anthropic) was used to help draft backend and documentation explanation.
+- An AI assistant (Claude, Anthropic) was used to help draft backend(partly) and draft documentation.
