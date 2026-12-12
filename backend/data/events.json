@@ -1,0 +1,56 @@
+{
+  "world": [
+    {"id": "w-exam-season", "title": "Exam season", "text": "The library is full from 7 am. Everyone around you looks tired.", "effects": {"stress": 8, "social": -5}},
+    {"id": "w-delivery-up", "title": "Delivery fees went up", "text": "Delivery apps raised fees again. Your feed is full of complaints.", "effects": {"stress": 3}},
+    {"id": "w-festival", "title": "Campus festival week", "text": "Concerts, food trucks, friends everywhere. Hard to stay home.", "effects": {"social": 10, "stress": -5, "study": -4}},
+    {"id": "w-cold", "title": "A cold is going around", "text": "Half of your class is coughing.", "effects": {"energy": -8}},
+    {"id": "w-crackdown", "title": "Immigration crackdown in the news", "text": "News reports say inspections of restaurants hiring students without permits are increasing.", "effects": {"stress": 5}},
+    {"id": "w-sunny", "title": "Perfect weather", "text": "Clear skies, cherry blossoms, the Han river is calling.", "effects": {"energy": 5, "stress": -5}},
+    {"id": "w-rent-notice", "title": "Utility bill arrives", "text": "Heating was expensive this month.", "effects": {"money": -30000, "stress": 4}}
+  ],
+  "personal": [
+    {"id": "p-friend-dinner", "title": "Dinner invitation", "text": "Friends are going to a Korean BBQ place. Your share would be about 35,000 won.", "choices": [
+      {"label": "Go and enjoy it", "effects": {"money": -35000, "social": 12, "stress": -6}, "tag": "fun"},
+      {"label": "Say you're busy and cook at home", "effects": {"social": -6, "stress": 2}, "tag": "savings"}]},
+    {"id": "p-cash-job", "title": "Cash job offer", "text": "A restaurant owner offers 13,000 won per hour in cash, no contract, no questions. 'Lots of students do it.'", "choices": [
+      {"label": "Ask about a proper contract", "effects": {"stress": 2}, "tag": "legal"},
+      {"label": "Keep it in mind", "effects": {"stress": 3}, "tag": "illegal"}]},
+    {"id": "p-laptop", "title": "Laptop broke", "text": "Your laptop won't turn on two days before a deadline. Repair costs 180,000 won.", "choices": [
+      {"label": "Repair it now", "effects": {"money": -180000, "stress": -5}, "tag": "emergency"},
+      {"label": "Use the library computers", "effects": {"energy": -10, "stress": 10, "study": -4}, "tag": "savings"}]},
+    {"id": "p-study-group", "title": "Study group", "text": "Classmates are forming a study group for the hardest course.", "choices": [
+      {"label": "Join", "effects": {"study": 12, "social": 5, "energy": -6}, "tag": "study"},
+      {"label": "Study alone", "effects": {"study": 6, "stress": 3}, "tag": "study"}]},
+    {"id": "p-sale", "title": "Big sale", "text": "Sneakers you wanted are 40% off. Still 89,000 won.", "choices": [
+      {"label": "Buy them", "effects": {"money": -89000, "stress": -5}, "tag": "shopping"},
+      {"label": "Close the app", "effects": {"stress": 2}, "tag": "savings"}]},
+    {"id": "p-night-out", "title": "Club night", "text": "Hongdae on Friday. You'll be wrecked on Saturday.", "choices": [
+      {"label": "Go all night", "effects": {"money": -60000, "social": 15, "energy": -18, "stress": -8}, "tag": "fun"},
+      {"label": "Go for two hours", "effects": {"money": -25000, "social": 7, "energy": -6}, "tag": "fun"},
+      {"label": "Stay in", "effects": {"energy": 8, "social": -4}, "tag": "rest"}]},
+    {"id": "p-tutoring", "title": "Tutoring request", "text": "A friend asks for help with programming homework. They offer to pay you.", "choices": [
+      {"label": "Help for free", "effects": {"social": 8, "energy": -5, "study": 4}, "tag": "social"},
+      {"label": "Take 30,000 won (no permit needed? not sure)", "effects": {"money": 30000, "energy": -5, "stress": 3}, "tag": "illegal"}]},
+    {"id": "p-sick", "title": "You feel sick", "text": "Fever and sore throat. The clinic visit costs about 15,000 won.", "choices": [
+      {"label": "Go to the clinic and rest", "effects": {"money": -15000, "energy": 10, "study": -3}, "tag": "health"},
+      {"label": "Push through", "effects": {"energy": -12, "stress": 8}, "tag": "health"}]},
+    {"id": "p-phone-scam", "title": "Strange message", "text": "'Your parcel is held at customs. Pay 3,200 won here to release it: bit.ly/...'", "choices": [
+      {"label": "Pay, it's only 3,200 won", "effects": {"money": -250000, "stress": 25}, "tag": "scam"},
+      {"label": "Ignore and report it", "effects": {"stress": -2}, "tag": "safe"}]},
+    {"id": "p-gym", "title": "Gym membership", "text": "The campus gym offers a semester pass for 60,000 won.", "choices": [
+      {"label": "Buy it", "effects": {"money": -60000, "energy": 10, "stress": -8}, "tag": "health"},
+      {"label": "Run outside for free", "effects": {"energy": 4, "stress": -3}, "tag": "health"}]},
+    {"id": "p-convenience", "title": "Late night snacks", "text": "It's 1 am. The convenience store is right downstairs.", "choices": [
+      {"label": "Ramyeon and kimbap", "effects": {"money": -8000, "stress": -3}, "tag": "food"},
+      {"label": "Go to sleep", "effects": {"energy": 6}, "tag": "rest"}]},
+    {"id": "p-assignment", "title": "Group project chaos", "text": "Your teammate disappeared. The project is due Friday.", "choices": [
+      {"label": "Do their part yourself", "effects": {"study": 6, "energy": -14, "stress": 12}, "tag": "study"},
+      {"label": "Tell the professor", "effects": {"stress": 4, "social": -4}, "tag": "study"}]},
+    {"id": "p-home-food", "title": "Package from home", "text": "Your family sent a box of food and snacks.", "choices": [
+      {"label": "Keep it for yourself", "effects": {"money": 30000, "stress": -5}, "tag": "savings"},
+      {"label": "Share with your roommates", "effects": {"money": 15000, "social": 10}, "tag": "social"}]},
+    {"id": "p-overtime", "title": "Extra shift", "text": "Your manager asks you to stay three more hours. 'Just this once, cash.'", "choices": [
+      {"label": "Stay", "effects": {"money": 39000, "energy": -10, "stress": 6}, "tag": "illegal"},
+      {"label": "Politely refuse", "effects": {"stress": 3}, "tag": "legal"}]}
+  ]
+}
